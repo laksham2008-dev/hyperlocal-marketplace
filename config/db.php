@@ -5,11 +5,7 @@ $username = "root";
 $password = "";
 $database = "farmconnect";
 
-$conn = mysqli_connect($servername, $username, $password, $database);
+$conn = mysqli_connect($host, $username, $password, $database);
 
-if (!$conn) {
-    die("Connection failed: " . mysqli_connect_error());
-    
-}
 
 ?>
